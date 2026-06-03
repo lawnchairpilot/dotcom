@@ -1,5 +1,21 @@
 [
   {
+    "title": "Socal Trip",
+    "description": "Took my talents down to southern california to visit some friends.",
+    "date": "May 2026",
+    "photos": [
+      {
+        "src": "/assets/photos/socal/sano.jpg"
+      },
+      {
+        "src": "/assets/photos/socal/tent.jpg"
+      },
+      {
+        "src": "/assets/photos/socal/jalama.jpg"
+      }
+    ]
+  },
+  {
     "title": "Splendid Day",
     "description": "My lil cousin having a ball.",
     "date": "March 2026",
