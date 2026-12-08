@@ -1,5 +1,28 @@
 [
   {
+    "title": "El Salv Surf Trip",
+    "description": "Spoke some terrible spanish, ate some fish, surfed our brains out.",
+    "date": "November 2026",
+    "location": "El Zonte, El Salvador",
+    "photos": [
+      {
+        "src": "/assets/photos/elsalv/kev.jpeg"
+      },
+      {
+        "src": "/assets/photos/elsalv/dov.jpeg"
+      },
+      {
+        "src": "/assets/photos/elsalv/kevdov.jpeg"
+      },
+      {
+        "src": "/assets/photos/elsalv/brella.jpeg"
+      },
+      {
+        "src": "/assets/photos/elsalv/zonte.jpeg"
+      }
+    ]
+  },
+  {
     "title": "Socal Trip",
     "description": "Took my talents down to southern california to visit some friends.",
     "date": "May 2026",
